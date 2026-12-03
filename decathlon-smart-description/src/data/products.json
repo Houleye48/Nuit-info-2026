@@ -1,0 +1,99 @@
+[
+  {
+    "id": "chaussettes-running-rw500",
+    "name": "Lot de Chaussettes de Sport Respirantes RW500",
+    "brand": "Kiprun / Decathlon",
+    "category": "Running & Quotidien",
+    "profile": "simple",
+    "basePrice": 6.99,
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?auto=format&fit=crop&w=900&q=80",
+    "shortPitch": "Confort immédiat, maintien sans glissement et résistance pensée pour l'entraînement régulier.",
+    "levelDescriptions": {
+      "debutant": "Des chaussettes douces qui limitent les frottements et les ampoules dès vos premières sorties ou au quotidien.",
+      "regulier": "Bon compromis entre respirabilité, maintien de la voûte plantaire et durabilité sur vos séances hebdomadaires.",
+      "expert": "Fil polyamide renforcé aux zones d'abrasion (talon/pointe) et tricotage aéré pour évacuer la chaleur sur sorties dynamiques."
+    },
+    "audioSummary": "Lot de chaussettes de sport respirantes RW500. Produit simple et polyvalent, disponible en lots économiques avec renforts anti-frottement.",
+    "sizes": ["35-38", "39-42", "43-46"],
+    "sizeGuideTip": "Prenez votre pointure habituelle. Entre deux pointures, choisissez la taille inférieure pour un maintien plus ajusté.",
+    "packs": [
+      { "id": "pack-1", "label": "1 paire", "quantity": 1, "unitPrice": 6.99, "badge": null },
+      { "id": "pack-3", "label": "Lot de 3 paires", "quantity": 3, "unitPrice": 5.50, "badge": "-21% conseillé" },
+      { "id": "pack-5", "label": "Lot de 5 paires", "quantity": 5, "unitPrice": 4.80, "badge": "-31% max économies" }
+    ],
+    "resistance": {
+      "abrasionScore": 8.4,
+      "label": "Résistance renforcée talon & pointe",
+      "details": "Bouclettes anti-ampoules et couture plate à la pointe du pied."
+    },
+    "secondLife": {
+      "repairabilityScore": 7.5,
+      "secondLifeAvailable": false,
+      "note": "Article d'hygiène/textile direct : privilégiez le lot pour optimiser le coût par séance."
+    },
+    "accessories": [
+      { "id": "acc-1", "name": "Chaussures Running Cushion", "price": 54.99, "reason": "Idéal pour l'amorti sur route" },
+      { "id": "acc-2", "name": "Baume anti-frottements", "price": 7.99, "reason": "Protection complémentaire sur longues distances" }
+    ],
+    "reviews": [
+      { "id": "r1", "author": "Camille", "level": "debutant", "tag": "Confort", "rating": 5, "comment": "Aucune ampoule sur mes 5 km, très agréables à porter." },
+      { "id": "r2", "author": "Yanis", "level": "regulier", "tag": "Rapport qualité/prix", "rating": 5, "comment": "Le lot de 3 est super rentable, elles gardent bien leur forme après lavage." },
+      { "id": "r3", "author": "Claire", "level": "expert", "tag": "Résistance", "rating": 4, "comment": "Tiennent bien l'usure, parfaites pour l'entraînement quotidien." }
+    ]
+  },
+  {
+    "id": "velo-gravel-van-rysel-grvl",
+    "name": "Vélo Gravel Van Rysel GRVL AF Shimano GRX",
+    "brand": "Van Rysel",
+    "category": "Gravel & Aventure",
+    "profile": "technical",
+    "basePrice": 1499.00,
+    "image": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=900&q=80",
+    "shortPitch": "Polyvalence route, chemins roulants et pistes engagées avec géométrie endurance et fixations bikepacking.",
+    "levelDescriptions": {
+      "debutant": "Un vélo rassurant et stable sur les chemins : freins puissants et vitesses simples pour explorer sans stress.",
+      "regulier": "Excellent équilibre entre rendement sur bitume et motricité sur gravier pour vos sorties du week-end et randonnées.",
+      "expert": "Cadre aluminium 6061 triple butted, groupe dédié gravel à embrayage anti-déraillage et dégagement pneu généreux pour traces techniques."
+    },
+    "audioSummary": "Vélo Gravel Van Rysel GRVL AF. Vélo technique conçu pour la route et les chemins, avec géométrie endurance, atelier disponible et options Seconde Vie.",
+    "sizes": [
+      { "size": "XS", "height": "155 - 165 cm", "stack": "528 mm", "reach": "368 mm" },
+      { "size": "S", "height": "165 - 173 cm", "stack": "548 mm", "reach": "376 mm" },
+      { "size": "M", "height": "173 - 180 cm", "stack": "571 mm", "reach": "384 mm" },
+      { "size": "L", "height": "180 - 188 cm", "stack": "596 mm", "reach": "393 mm" },
+      { "size": "XL", "height": "188 - 196 cm", "stack": "620 mm", "reach": "402 mm" }
+    ],
+    "specs": {
+      "frame": "Aluminium 6061 double/triple butted + fourche carbone pivot conique",
+      "drivetrain": "Transmission mono-plateau ou double dédiée Gravel (anti-ballotement)",
+      "brakes": "Freins à disque hydrauliques fiables par temps humide ou boueux",
+      "tireClearance": "Compatible pneus jusqu'à 42 mm (ou 700c / 650B selon montage)",
+      "weightApprox": "10,2 kg (taille M)"
+    },
+    "workshop": {
+      "available": true,
+      "firstCheck": "Révision offerte dans les 6 mois suivant l'achat",
+      "leadTime": "Prise en charge atelier sous 48h en magasin"
+    },
+    "secondLife": {
+      "repairabilityScore": 8.8,
+      "secondLifeAvailable": true,
+      "note": "Pièces standards remplaçables (patte de dérailleur, plaquettes, pneus, ruban cintre) et éligible reconditionnement Seconde Vie."
+    },
+    "terrainProfile": {
+      "surfaces": ["Routes de campagne", "Chemins blancs & gravier", "Sentiers forestiers roulants"],
+      "weather": "Sec à humide (garde-boues & pneus cramponnés conseillés sous la pluie)",
+      "effort": "Endurance moyenne à longue distance, bikepacking"
+    },
+    "accessories": [
+      { "id": "acc-g1", "name": "Sacoche de cadre étanche 3L", "price": 34.99, "reason": "Rangement outils et coupe-vent sans gêner le pédalage" },
+      { "id": "acc-g2", "name": "Mini-pompe haute pression + chambre à air", "price": 24.99, "reason": "Indispensable en cas de crevaison sur chemin" },
+      { "id": "acc-g3", "name": "Porte-bidon renforcé anti-vibration", "price": 12.99, "reason": "Maintient le bidon même sur piste caillouteuse" }
+    ],
+    "reviews": [
+      { "id": "r101", "author": "Mehdi", "level": "debutant", "tag": "Prise en main", "rating": 5, "comment": "Très stable sur les chemins de terre, je me suis senti en confiance dès la première sortie." },
+      { "id": "r102", "author": "Sonia", "level": "regulier", "tag": "Polyvalence", "rating": 5, "comment": "Parfait pour enchaîner 20 km de route puis 40 km de gravel le dimanche matin." },
+      { "id": "r103", "author": "Lucas", "level": "expert", "tag": "Technique & Fiabilité", "rating": 4, "comment": "Bonne base évolutive, freinage constant et montage propre ; j'ai juste adapté la pression des pneus selon le terrain." }
+    ]
+  }
+]
